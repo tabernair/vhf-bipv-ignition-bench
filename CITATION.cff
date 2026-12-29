@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the Zenodo DOI below."
+title: "VHF-BIPV-Ignition-Bench v1.0: Coupled Transient 1D Finite-Volume Conduction, Arrhenius Pyrolysis, and External Facade Plume Ignition Solver for Glass-Glass BIPV"
+type: software
+authors:
+  - family-names: Stephen
+    given-names: Martin
+    orcid: "https://orcid.org/0009-0001-2059-9597"
+    affiliation: "Tabernair UG (haftungsbeschränkt), Erlangen, Germany"
+version: "1.0.1"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25583950"
+url: "https://zenodo.org/records/25583950"
+license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25583950"
+    description: "Canonical version DOI on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25537061"
+    description: "Concept DOI (all versions) on Zenodo"
+keywords:
+  - "BIPV"
+  - "VHF"
+  - "fire safety"
+  - "critical heat flux"
+  - "ignition delay"
+  - "Arrhenius pyrolysis"
